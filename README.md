@@ -1,5 +1,9 @@
 # Evaluación Final Transversal: Control de acceso y consultas en Oracle
 
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
 Este proyecto corresponde a la **Evaluación Final Transversal** de la asignatura Consulta de Bases de Datos. Se trabaja en **Oracle XE** con **Oracle SQL Developer**, usando usuarios, roles, privilegios, sinónimos públicos y privados, vistas e índices, junto con joins, subconsultas, funciones de una fila y de grupo, y planes de ejecución.
 
 ## 📋 Descripción
